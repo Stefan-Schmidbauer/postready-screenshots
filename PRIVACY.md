@@ -77,7 +77,7 @@ location with a new "Last updated" date.
 
 ## Contact
 
-For privacy questions or data requests, email support@ancroo.com. To report a
+For privacy questions or data requests, email contact@ancroo.com. To report a
 security vulnerability, please use [GitHub's private vulnerability
 reporting](https://github.com/Stefan-Schmidbauer/postready-screenshots/security/advisories/new)
 rather than a public issue. For other, non-sensitive questions you can open an

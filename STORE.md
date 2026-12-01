@@ -62,7 +62,7 @@ Good to know:
 
 Free and open source (MIT licence) — a private project. The full source is on GitHub, so you can read exactly what it does before you install it.
 
-Questions or feedback? Email support@ancroo.com.
+Questions or feedback? Email contact@ancroo.com.
 
 PostReady is an independent project and not affiliated with or endorsed by any of the platforms named above. Product names are used only to describe image formats; all trademarks belong to their respective owners.
 
@@ -114,7 +114,7 @@ Gut zu wissen:
 
 Kostenlos und Open Source (MIT-Lizenz) – ein privates Projekt. Der komplette Quellcode liegt auf GitHub, du kannst also vor der Installation nachlesen, was die Erweiterung tut.
 
-Fragen oder Feedback? Schreib an support@ancroo.com.
+Fragen oder Feedback? Schreib an contact@ancroo.com.
 
 PostReady ist ein unabhängiges Projekt und steht in keiner Verbindung zu den oben genannten Plattformen. Produktnamen dienen nur zur Bezeichnung der Bildformate; alle Marken gehören ihren jeweiligen Inhabern.
 
@@ -135,7 +135,7 @@ in both.
 |---|---|
 | Homepage URL | `https://github.com/Stefan-Schmidbauer/postready-screenshots` |
 | Support URL | `https://github.com/Stefan-Schmidbauer/postready-screenshots/issues` |
-| Contact email (Account tab) | `support@ancroo.com` — the public address for users, never the login of the publisher account |
+| Contact email (Account tab) | `contact@ancroo.com` — the public address for users, never the login of the publisher account |
 
 **Privacy policy URL:**
 

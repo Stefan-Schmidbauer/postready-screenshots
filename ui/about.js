@@ -5,7 +5,7 @@ import { t } from '../lib/i18n.js';
 
 const REPO_URL = 'https://github.com/Stefan-Schmidbauer/postready-screenshots';
 const STORE_URL = 'https://chromewebstore.google.com/detail/postready-screenshots/jgplipgmkfmcknlpakfaoihdhafcgpfi';
-const FEEDBACK_URL = 'mailto:support@ancroo.com?subject=PostReady%20Feedback';
+const FEEDBACK_URL = 'mailto:contact@ancroo.com?subject=PostReady%20Feedback';
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
