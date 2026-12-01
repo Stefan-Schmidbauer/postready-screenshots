@@ -186,7 +186,7 @@ To report a security vulnerability, please use
 [GitHub's private vulnerability reporting](https://github.com/Stefan-Schmidbauer/postready-screenshots/security/advisories/new)
 instead of opening a public issue.
 
-## Support
+## Feedback
 
 Questions or feedback? Email [support@ancroo.com](mailto:support@ancroo.com) or
 open an [issue](https://github.com/Stefan-Schmidbauer/postready-screenshots/issues).
@@ -201,6 +201,8 @@ image formats; all trademarks belong to their respective owners.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
 
 ## Author
 

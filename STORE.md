@@ -60,9 +60,9 @@ Good to know:
 • Very large formats such as 4K (3840 × 2160) need a large enough screen – or switch the size unit to physical screen pixels in the popup.
 • Available in English and German.
 
-Free and open source (MIT licence) — the full source is on GitHub, so you can read exactly what it does before you install it.
+Free and open source (MIT licence) — a private project. The full source is on GitHub, so you can read exactly what it does before you install it.
 
-Questions or feedback? Email support@ancroo.com — happy to help.
+Questions or feedback? Email support@ancroo.com.
 
 PostReady is an independent project and not affiliated with or endorsed by any of the platforms named above. Product names are used only to describe image formats; all trademarks belong to their respective owners.
 
@@ -112,9 +112,9 @@ Gut zu wissen:
 • Sehr große Formate wie 4K (3840 × 2160) brauchen einen ausreichend großen Bildschirm – oder du stellst die Größenangabe im Popup auf physische Bildschirmpixel um.
 • Verfügbar auf Deutsch und Englisch.
 
-Kostenlos und Open Source (MIT-Lizenz) – der komplette Quellcode liegt auf GitHub, du kannst also vor der Installation nachlesen, was die Erweiterung tut.
+Kostenlos und Open Source (MIT-Lizenz) – ein privates Projekt. Der komplette Quellcode liegt auf GitHub, du kannst also vor der Installation nachlesen, was die Erweiterung tut.
 
-Fragen oder Feedback? Schreib an support@ancroo.com – ich helfe gern.
+Fragen oder Feedback? Schreib an support@ancroo.com.
 
 PostReady ist ein unabhängiges Projekt und steht in keiner Verbindung zu den oben genannten Plattformen. Produktnamen dienen nur zur Bezeichnung der Bildformate; alle Marken gehören ihren jeweiligen Inhabern.
 
